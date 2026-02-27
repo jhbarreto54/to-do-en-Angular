@@ -1,0 +1,14 @@
+<div class="todo">
+	<h1>TO DO - Materias</h1>
+
+	<div class="todo-controls">
+		<input class="todo-input" placeholder="Nueva materia" [(ngModel)]="nueva" (keydown.enter)="agregar()">
+		<button class="todo-add" (click)="agregar()">Agregar</button>
+	</div>
+
+	<ul class="todo-list">
+		<li class="todo-item" *ngFor="let m of materias; index as i">
+			<span class="todo-text">{{ m }}</span>
+		</li>
+	</ul>
+</div>

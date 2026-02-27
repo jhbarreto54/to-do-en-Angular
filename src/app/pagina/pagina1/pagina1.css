@@ -1,0 +1,44 @@
+/* Simple styles for the TODO list */
+h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+
+.todo-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.todo-input {
+  padding: 6px 8px;
+  font-size: 14px;
+  flex: 1 1 auto;
+}
+
+.todo-add {
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+.todo-list {
+  margin-top: 12px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.todo-text {
+  flex: 1 1 auto;
+}
+
+
